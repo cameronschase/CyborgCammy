@@ -1,7 +1,6 @@
 /**
  * This file handles the stop command which stops the song, clears the queue, and disconnects the bot from the voice channel
  * @author Cameron Chase
- * cameron.chase@gmail.com
  * January 6, 2026
  */
 

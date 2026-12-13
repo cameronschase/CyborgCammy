@@ -1,7 +1,6 @@
 /**
  * This file contains the methods needed to calculate and give a timeout
  * @author Cameron Chase
- * cameron.chase@gmail.com
  * January 6, 2026
  */
 

@@ -1,7 +1,6 @@
 /**
  * This file puts everything together and loads all commands and behaviors the bot performs
  * @author Cameron Chase
- * cameron.chase@gmail.com
  * January 6, 2026
  */
 require("dotenv").config();

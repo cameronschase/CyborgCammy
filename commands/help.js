@@ -1,7 +1,6 @@
 /**
  * This file contains the help command which guides a user on how to use the commands
  * @author Cameron Chase
- * cameron.chase@gmail.com
  * January 6, 2026
  */
 

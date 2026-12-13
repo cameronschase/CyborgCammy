@@ -1,7 +1,6 @@
 /**
  * This file is the command to ban a user from a server
  * @author Cameron Chase
- * cameron.chase@gmail.com
  * Janaury 6, 2026
  */
 

@@ -1,7 +1,6 @@
 /**
  * This file is the joke command which randomly selects a CS joke to tell
  * @author Cameron Chase
- * cameron.chase@gmail.com
  * January 6, 2026
  */
 

@@ -1,7 +1,6 @@
 /**
  * This file is everything required to use the {prefix}play command
  * @author Cameron Chase
- * cameron.chase@gmail.com
  * January 6, 2026
  */
 

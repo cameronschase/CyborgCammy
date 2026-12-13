@@ -1,7 +1,6 @@
 /**
  * This file is the clear command which purges a specified number of messages from a text channel
  * @author Cameron Chase
- * cameron.chase@gmail.com
  * Janaury 6, 2026
  */
 

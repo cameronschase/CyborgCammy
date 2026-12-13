@@ -1,7 +1,6 @@
 /**
  * This file handles everything needed for a user with permissions to add a bad word to the censored words list
  * @author Cameron Chase
- * cameron.chase@gmail.com
  * January 6, 2026
  */
 

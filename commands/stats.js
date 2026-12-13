@@ -1,7 +1,6 @@
 /**
  * This file is the server stats command
  * @author Cameron Chase
- * cameron.chase@gmail.com
  * Janaury 6, 2026
  */
 

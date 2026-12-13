@@ -1,7 +1,6 @@
 /**
  * This file is everything needed for {prefix}queue
  * @author Cameron Chase
- * cameron.chase@gmail.com
  * January 6, 2026
  */
 

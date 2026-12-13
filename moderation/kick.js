@@ -1,7 +1,6 @@
 /**
  * This file handles the kick method to remove a member from a server
  * @author Cameron Chase
- * cameron.chase@gmail.com
  * January 6, 2026
  */
 

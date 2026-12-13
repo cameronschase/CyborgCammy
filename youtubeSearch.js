@@ -1,7 +1,6 @@
 /**
  * This file uses the youtube api to find a song while implementing a heuristic to ensure it's not a crappy remix of that song
  * @author Cameron Chase
- * cameron.chase@gmail.com
  * January 6, 2026
  */
 

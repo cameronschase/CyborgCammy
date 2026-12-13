@@ -1,7 +1,6 @@
 /**
  * This file is everything needed to play audio through the bot
  * @author Cameron Chase
- * cameron.chase@gmail.com
  * January 6, 2026
  */
 

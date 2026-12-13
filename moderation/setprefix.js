@@ -1,7 +1,6 @@
 /**
  * This file is the command to change/set the prefix
  * @author Cameron Chase
- * cameron.chase@gmail.com
  * January 6, 2026
  */
 
